@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Snake - 智能贪吃蛇</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 AI Snake</h1>
+            <div class="score-board">
+                <div class="score">分数: <span id="score">0</span></div>
+                <div class="high-score">最高分: <span id="highScore">0</span></div>
+                <div class="ai-status">
+                    <span id="aiStatus">AI辅助: 关闭</span>
+                    <button id="aiToggle">启用AI</button>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div class="ai-overlay" id="aiOverlay"></div>
+        </div>
+        
+        <div class="controls">
+            <div class="game-controls">
+                <button id="startBtn">开始游戏</button>
+                <button id="pauseBtn">暂停</button>
+                <button id="resetBtn">重置</button>
+            </div>
+            
+            <div class="ai-controls">
+                <div class="ai-feature">
+                    <label>
+                        <input type="checkbox" id="pathHint"> 路径提示
+                    </label>
+                </div>
+                <div class="ai-feature">
+                    <label>
+                        <input type="checkbox" id="dangerAlert"> 危险警告
+                    </label>
+                </div>
+                <div class="ai-feature">
+                    <label>
+                        <input type="checkbox" id="autoMode"> 自动模式
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>游戏说明</h3>
+            <p>使用方向键或WASD控制蛇的移动</p>
+            <p>🔹 蓝色方块: 普通食物 (+10分)</p>
+            <p>🔸 金色方块: 特殊食物 (+50分)</p>
+            <p>⚡ AI辅助功能让游戏更智能有趣!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
